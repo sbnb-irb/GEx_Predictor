@@ -71,12 +71,20 @@ instance/
 # Sphinx documentation
 docs/_build/
 
+fold_*
+replication/
+
+
+
 # PyBuilder
 .pybuilder/
 target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+
+notebooks_test/
+notebooks/
 
 # IPython
 profile_default/
