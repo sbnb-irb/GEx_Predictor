@@ -1,0 +1,29 @@
+{
+
+    "PATH": {
+        "SINGULARITY_IMAGE": "'/path/to/cc.simg'",
+        "CC_REPO": "'/path/to/chemical_checker'",
+        "CC_TMP": "'/path/to/scratch/cc/tmp_folder/'"
+    },
+    "TOOLS": {
+        "node2vec_exec" : "'/opt/node2vec'",
+        "snap": "'/opt'"
+    },
+
+    "DB": {
+        "dialect": "'postgresql'",
+        "port":  "'5432'",
+        "host": "'<db_host>'",
+        "user": "'<db_user>'",
+        "password": "'<db_password>'",
+        "database": "'<cc_database_name>'",
+        "calcdata_dbname": "'cc_calcdata'",
+        "uniprot_db_version" : "'2022_01'"
+    },
+    "HPC": {
+        "system" : "'slurm'",
+        "host": "'<cluster_login_host>'",
+        "username": "'<cluster_username>'",
+        "password": "'<cluster_password>'"
+    }
+}
